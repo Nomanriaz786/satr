@@ -1,0 +1,37 @@
+{
+  "name": "satr",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 4390",
+    "build": "next build",
+    "start": "next start -p 4390",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "samples": "node scripts/samples.ts",
+    "eval": "node --env-file-if-exists=.env.local scripts/eval.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.118",
+    "ai": "^7.0.173",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "sharp": "^0.35.5",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5",
+    "vitest": "^5.1.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}

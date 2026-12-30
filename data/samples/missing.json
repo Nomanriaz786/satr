@@ -1,0 +1,713 @@
+{
+ "reader": {
+  "kind": "model",
+  "model": "gpt-6.1-terra",
+  "promptVersion": "read-v2",
+  "readAt": "2026-12-30T06:11:38.853Z"
+ },
+ "pages": [
+  {
+   "pageLabel": "Page 1 of 3",
+   "wallet": "Titli Wallet",
+   "holder": "Faisal Dostani",
+   "period": "01 Sep 2026 to 30 Nov 2026",
+   "opening": {
+    "text": "13,000.00",
+    "at": {
+     "x1": 35,
+     "y1": 188,
+     "x2": 266,
+     "y2": 188,
+     "h": 44
+    }
+   },
+   "closing": {
+    "text": "137,372.03",
+    "at": {
+     "x1": 277,
+     "y1": 188,
+     "x2": 508,
+     "y2": 188,
+     "h": 44
+    }
+   },
+   "rows": [
+    {
+     "date": "01 Sep 2026",
+     "time": "16:17",
+     "txId": "48256294805",
+     "type": "Money received",
+     "party": "Subah Ka Tara Foods",
+     "note": "Tankhwah Sep",
+     "debit": null,
+     "credit": "83,500.00",
+     "fee": null,
+     "balance": "96,500.00",
+     "at": {
+      "x1": 35,
+      "y1": 273,
+      "x2": 964,
+      "y2": 273,
+      "h": 31
+     }
+    },
+    {
+     "date": "04 Sep 2026",
+     "time": "14:48",
+     "txId": "48256515375",
+     "type": "Money sent",
+     "party": "Adeel Bhatti",
+     "note": "Ammi ke liye",
+     "debit": "5,070.00",
+     "credit": null,
+     "fee": "32.00",
+     "balance": "91,398.00",
+     "at": {
+      "x1": 35,
+      "y1": 304,
+      "x2": 964,
+      "y2": 304,
+      "h": 31
+     }
+    },
+    {
+     "date": "05 Sep 2026",
+     "time": "18:33",
+     "txId": "48256814656",
+     "type": "Money sent",
+     "party": "Malik Makan",
+     "note": "Ghar ka kiraya",
+     "debit": "22,000.00",
+     "credit": null,
+     "fee": "25.00",
+     "balance": "69,373.00",
+     "at": {
+      "x1": 35,
+      "y1": 334,
+      "x2": 964,
+      "y2": 334,
+      "h": 31
+     }
+    },
+    {
+     "date": "08 Sep 2026",
+     "time": "12:43",
+     "txId": "48262332660",
+     "type": "Merchant",
+     "party": "Chand Raat Bakers",
+     "note": "راشن",
+     "debit": "1,370.00",
+     "credit": null,
+     "fee": null,
+     "balance": "68,003.00",
+     "at": {
+      "x1": 35,
+      "y1": 365,
+      "x2": 964,
+      "y2": 365,
+      "h": 31
+     }
+    },
+    {
+     "date": "08 Sep 2026",
+     "time": "20:07",
+     "txId": "48263838912",
+     "type": "Merchant",
+     "party": "Do Taare Kiryana",
+     "note": "Ghar ka rashan",
+     "debit": "1,760.00",
+     "credit": null,
+     "fee": null,
+     "balance": "66,243.00",
+     "at": {
+      "x1": 35,
+      "y1": 396,
+      "x2": 964,
+      "y2": 396,
+      "h": 31
+     }
+    },
+    {
+     "date": "08 Sep 2026",
+     "time": "20:42",
+     "txId": "48268625677",
+     "type": "Merchant",
+     "party": "Do Taare Kiryana",
+     "note": "Ghar ka rashan",
+     "debit": "1,820.00",
+     "credit": null,
+     "fee": null,
+     "balance": "64,423.00",
+     "at": {
+      "x1": 35,
+      "y1": 427,
+      "x2": 964,
+      "y2": 427,
+      "h": 31
+     }
+    },
+    {
+     "date": "11 Sep 2026",
+     "time": "17:02",
+     "txId": "48268970120",
+     "type": "Bill",
+     "party": "Roshni Electric",
+     "note": "بجلی کا بل",
+     "debit": "2,111.33",
+     "credit": null,
+     "fee": null,
+     "balance": "62,311.67",
+     "at": {
+      "x1": 35,
+      "y1": 458,
+      "x2": 964,
+      "y2": 458,
+      "h": 31
+     }
+    },
+    {
+     "date": "12 Sep 2026",
+     "time": "20:54",
+     "txId": "48271585429",
+     "type": "Cash out",
+     "party": "Agent 4471",
+     "note": "Naqad raqam",
+     "debit": "5,840.00",
+     "credit": null,
+     "fee": "40.00",
+     "balance": "56,431.67",
+     "at": {
+      "x1": 35,
+      "y1": 488,
+      "x2": 964,
+      "y2": 488,
+      "h": 31
+     }
+    },
+    {
+     "date": "14 Sep 2026",
+     "time": "16:07",
+     "txId": "48273235506",
+     "type": "Cash out",
+     "party": "Agent 4471",
+     "note": "Naqad raqam",
+     "debit": "10,230.00",
+     "credit": null,
+     "fee": "91.00",
+     "balance": "46,110.67",
+     "at": {
+      "x1": 35,
+      "y1": 519,
+      "x2": 964,
+      "y2": 519,
+      "h": 31
+     }
+    },
+    {
+     "date": "14 Sep 2026",
+     "time": "19:59",
+     "txId": "48276454871",
+     "type": "Cash out",
+     "party": "Agent 4471",
+     "note": "Naqad raqam",
+     "debit": "6,160.00",
+     "credit": null,
+     "fee": "94.00",
+     "balance": "39,856.67",
+     "at": {
+      "x1": 35,
+      "y1": 550,
+      "x2": 964,
+      "y2": 550,
+      "h": 31
+     }
+    },
+    {
+     "date": "15 Sep 2026",
+     "time": "11:46",
+     "txId": "48279167265",
+     "type": "Mobile load",
+     "party": "Prepaid load",
+     "note": "Weekly package",
+     "debit": "680.00",
+     "credit": null,
+     "fee": null,
+     "balance": "39,176.67",
+     "at": {
+      "x1": 35,
+      "y1": 581,
+      "x2": 964,
+      "y2": 581,
+      "h": 31
+     }
+    },
+    {
+     "date": "17 Sep 2026",
+     "time": "19:39",
+     "txId": "48280145597",
+     "type": "Mobile load",
+     "party": "Prepaid load",
+     "note": "Weekly package",
+     "debit": "760.00",
+     "credit": null,
+     "fee": null,
+     "balance": "38,416.67",
+     "at": {
+      "x1": 35,
+      "y1": 611,
+      "x2": 964,
+      "y2": 611,
+      "h": 31
+     }
+    },
+    {
+     "date": "20 Sep 2026",
+     "time": "10:39",
+     "txId": "48283122113",
+     "type": "Mobile load",
+     "party": "Prepaid load",
+     "note": "Weekly package",
+     "debit": "1,000.00",
+     "credit": null,
+     "fee": null,
+     "balance": "37,416.67",
+     "at": {
+      "x1": 35,
+      "y1": 642,
+      "x2": 964,
+      "y2": 642,
+      "h": 31
+     }
+    },
+    {
+     "date": "20 Sep 2026",
+     "time": "15:19",
+     "txId": "48284408013",
+     "type": "Money sent",
+     "party": "Adeel Bhatti",
+     "note": "بچوں کی فیس",
+     "debit": "8,720.00",
+     "credit": null,
+     "fee": "17.00",
+     "balance": "28,679.67",
+     "at": {
+      "x1": 35,
+      "y1": 673,
+      "x2": 964,
+      "y2": 673,
+      "h": 31
+     }
+    },
+    {
+     "date": "22 Sep 2026",
+     "time": "09:33",
+     "txId": "48288774069",
+     "type": "Money received",
+     "party": "Kiran Lodhi",
+     "note": "Order ki payment",
+     "debit": null,
+     "credit": "13,670.00",
+     "fee": null,
+     "balance": "42,349.67",
+     "at": {
+      "x1": 35,
+      "y1": 704,
+      "x2": 964,
+      "y2": 704,
+      "h": 31
+     }
+    },
+    {
+     "date": "22 Sep 2026",
+     "time": "10:00",
+     "txId": "48295176616",
+     "type": "Cash out",
+     "party": "Agent 2086",
+     "note": "Naqad raqam",
+     "debit": "3,110.00",
+     "credit": null,
+     "fee": "63.00",
+     "balance": "39,176.67",
+     "at": {
+      "x1": 35,
+      "y1": 734,
+      "x2": 964,
+      "y2": 734,
+      "h": 31
+     }
+    },
+    {
+     "date": "22 Sep 2026",
+     "time": "16:52",
+     "txId": "48296086050",
+     "type": "Cash out",
+     "party": "Agent 4471",
+     "note": "Naqad raqam",
+     "debit": "3,020.00",
+     "credit": null,
+     "fee": "31.00",
+     "balance": "36,125.67",
+     "at": {
+      "x1": 35,
+      "y1": 765,
+      "x2": 964,
+      "y2": 765,
+      "h": 31
+     }
+    },
+    {
+     "date": "23 Sep 2026",
+     "time": "10:57",
+     "txId": "48301003595",
+     "type": "Cash in",
+     "party": "Agent 4471",
+     "note": "Naqad jama",
+     "debit": null,
+     "credit": "2,250.00",
+     "fee": null,
+     "balance": "38,375.67",
+     "at": {
+      "x1": 35,
+      "y1": 796,
+      "x2": 964,
+      "y2": 796,
+      "h": 31
+     }
+    },
+    {
+     "date": "25 Sep 2026",
+     "time": "19:15",
+     "txId": "48306528176",
+     "type": "Cash in",
+     "party": "Agent 2086",
+     "note": "Naqad jama",
+     "debit": null,
+     "credit": "7,110.00",
+     "fee": null,
+     "balance": "45,485.67",
+     "at": {
+      "x1": 35,
+      "y1": 827,
+      "x2": 964,
+      "y2": 827,
+      "h": 31
+     }
+    },
+    {
+     "date": "29 Sep 2026",
+     "time": "13:58",
+     "txId": "48314197744",
+     "type": "Cash in",
+     "party": "Agent 2086",
+     "note": "Naqad jama",
+     "debit": null,
+     "credit": "3,140.00",
+     "fee": null,
+     "balance": "48,625.67",
+     "at": {
+      "x1": 35,
+      "y1": 858,
+      "x2": 964,
+      "y2": 858,
+      "h": 31
+     }
+    },
+    {
+     "date": "03 Oct 2026",
+     "time": "13:03",
+     "txId": "48323134840",
+     "type": "Money received",
+     "party": "Subah Ka Tara Foods",
+     "note": "Tankhwah Oct",
+     "debit": null,
+     "credit": "84,000.00",
+     "fee": null,
+     "balance": "132,625.67",
+     "at": {
+      "x1": 35,
+      "y1": 888,
+      "x2": 964,
+      "y2": 888,
+      "h": 31
+     }
+    },
+    {
+     "date": "03 Oct 2026",
+     "time": "14:38",
+     "txId": "48323984981",
+     "type": "Merchant",
+     "party": "Chand Raat Bakers",
+     "note": "Ghar ka rashan",
+     "debit": "3,440.00",
+     "credit": null,
+     "fee": null,
+     "balance": "129,185.67",
+     "at": {
+      "x1": 35,
+      "y1": 919,
+      "x2": 964,
+      "y2": 919,
+      "h": 31
+     }
+    }
+   ]
+  },
+  {
+   "pageLabel": "Page 3 of 3",
+   "wallet": "Titli Wallet",
+   "holder": null,
+   "period": "01 Sep 2026 to 30 Nov 2026",
+   "opening": null,
+   "closing": null,
+   "rows": [
+    {
+     "date": "12 Nov 2026",
+     "time": "12:39",
+     "txId": "48440106494",
+     "type": "Money received",
+     "party": "Bushra Naz",
+     "note": "ادائیگی",
+     "debit": null,
+     "credit": "6,690.00",
+     "fee": null,
+     "balance": "155,714.76",
+     "at": {
+      "x1": 35,
+      "y1": 150,
+      "x2": 964,
+      "y2": 150,
+      "h": 31
+     }
+    },
+    {
+     "date": "13 Nov 2026",
+     "time": "15:00",
+     "txId": "48446596199",
+     "type": "Mobile load",
+     "party": "Prepaid load",
+     "note": "Weekly package",
+     "debit": "510.00",
+     "credit": null,
+     "fee": null,
+     "balance": "155,204.76",
+     "at": {
+      "x1": 35,
+      "y1": 181,
+      "x2": 964,
+      "y2": 181,
+      "h": 31
+     }
+    },
+    {
+     "date": "14 Nov 2026",
+     "time": "09:10",
+     "txId": "48450644005",
+     "type": "Cash in",
+     "party": "Agent 2086",
+     "note": "Naqad jama",
+     "debit": null,
+     "credit": "8,350.00",
+     "fee": null,
+     "balance": "163,554.76",
+     "at": {
+      "x1": 35,
+      "y1": 212,
+      "x2": 964,
+      "y2": 212,
+      "h": 31
+     }
+    },
+    {
+     "date": "14 Nov 2026",
+     "time": "15:57",
+     "txId": "48453496059",
+     "type": "Cash out",
+     "party": "Agent 4471",
+     "note": "Naqad raqam",
+     "debit": "7,780.00",
+     "credit": null,
+     "fee": "86.00",
+     "balance": "155,688.76",
+     "at": {
+      "x1": 35,
+      "y1": 242,
+      "x2": 964,
+      "y2": 242,
+      "h": 31
+     }
+    },
+    {
+     "date": "15 Nov 2026",
+     "time": "10:00",
+     "txId": "48453666524",
+     "type": "Bill",
+     "party": "Roshni Electric",
+     "note": "بجلی کا بل",
+     "debit": "3,558.73",
+     "credit": null,
+     "fee": null,
+     "balance": "152,130.03",
+     "at": {
+      "x1": 35,
+      "y1": 273,
+      "x2": 964,
+      "y2": 273,
+      "h": 31
+     }
+    },
+    {
+     "date": "16 Nov 2026",
+     "time": "14:48",
+     "txId": "48459325284",
+     "type": "Merchant",
+     "party": "Peeli Gari Fuel",
+     "note": "Petrol",
+     "debit": "1,110.00",
+     "credit": null,
+     "fee": null,
+     "balance": "151,020.03",
+     "at": {
+      "x1": 35,
+      "y1": 304,
+      "x2": 964,
+      "y2": 304,
+      "h": 31
+     }
+    },
+    {
+     "date": "17 Nov 2026",
+     "time": "18:20",
+     "txId": "48462759430",
+     "type": "Cash out",
+     "party": "Agent 4471",
+     "note": "Naqad raqam",
+     "debit": "11,460.00",
+     "credit": null,
+     "fee": "63.00",
+     "balance": "139,497.03",
+     "at": {
+      "x1": 35,
+      "y1": 335,
+      "x2": 964,
+      "y2": 335,
+      "h": 31
+     }
+    },
+    {
+     "date": "19 Nov 2026",
+     "time": "09:47",
+     "txId": "48464723186",
+     "type": "Merchant",
+     "party": "Do Taare Kiryana",
+     "note": "Ghar ka rashan",
+     "debit": "1,190.00",
+     "credit": null,
+     "fee": null,
+     "balance": "138,307.03",
+     "at": {
+      "x1": 35,
+      "y1": 365,
+      "x2": 964,
+      "y2": 365,
+      "h": 31
+     }
+    },
+    {
+     "date": "19 Nov 2026",
+     "time": "15:06",
+     "txId": "48471161321",
+     "type": "Mobile load",
+     "party": "Prepaid load",
+     "note": "Load",
+     "debit": "380.00",
+     "credit": null,
+     "fee": null,
+     "balance": "137,927.03",
+     "at": {
+      "x1": 35,
+      "y1": 396,
+      "x2": 964,
+      "y2": 396,
+      "h": 31
+     }
+    },
+    {
+     "date": "20 Nov 2026",
+     "time": "10:50",
+     "txId": "48475512601",
+     "type": "Merchant",
+     "party": "Chand Raat Bakers",
+     "note": "راشن",
+     "debit": "530.00",
+     "credit": null,
+     "fee": null,
+     "balance": "137,397.03",
+     "at": {
+      "x1": 35,
+      "y1": 427,
+      "x2": 964,
+      "y2": 427,
+      "h": 31
+     }
+    },
+    {
+     "date": "22 Nov 2026",
+     "time": "08:08",
+     "txId": "48482219427",
+     "type": "Merchant",
+     "party": "Peeli Gari Fuel",
+     "note": "Petrol",
+     "debit": "890.00",
+     "credit": null,
+     "fee": null,
+     "balance": "136,507.03",
+     "at": {
+      "x1": 35,
+      "y1": 458,
+      "x2": 964,
+      "y2": 458,
+      "h": 31
+     }
+    },
+    {
+     "date": "25 Nov 2026",
+     "time": "18:10",
+     "txId": "48486241418",
+     "type": "Cash in",
+     "party": "Agent 2086",
+     "note": "Naqad jama",
+     "debit": null,
+     "credit": "8,420.00",
+     "fee": null,
+     "balance": "144,927.03",
+     "at": {
+      "x1": 35,
+      "y1": 489,
+      "x2": 964,
+      "y2": 489,
+      "h": 31
+     }
+    },
+    {
+     "date": "27 Nov 2026",
+     "time": "19:03",
+     "txId": "48492358579",
+     "type": "Cash out",
+     "party": "Agent 4471",
+     "note": "Naqad raqam",
+     "debit": "7,450.00",
+     "credit": null,
+     "fee": "105.00",
+     "balance": "137,372.03",
+     "at": {
+      "x1": 35,
+      "y1": 520,
+      "x2": 964,
+      "y2": 520,
+      "h": 31
+     }
+    }
+   ]
+  }
+ ]
+}

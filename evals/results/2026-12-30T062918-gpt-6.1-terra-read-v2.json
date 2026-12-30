@@ -1,0 +1,31 @@
+{
+ "runAt": "2026-12-30T06:29:18.854Z",
+ "reader": {
+  "kind": "model",
+  "model": "gpt-6.1-terra",
+  "promptVersion": "read-v2"
+ },
+ "rulesVersion": "rules-v2",
+ "seeds": 4,
+ "results": [
+  {
+   "variant": "edited",
+   "documents": 4,
+   "pages": 4,
+   "failedPages": 0,
+   "rows": 84,
+   "found": 84,
+   "extra": 0,
+   "cells": 695,
+   "correct": 695,
+   "located": 84,
+   "planted": 4,
+   "caught": 4,
+   "falseAlarms": 0,
+   "unclear": 0,
+   "ms": 213544,
+   "usd": 0.113263
+  }
+ ],
+ "misses": []
+}

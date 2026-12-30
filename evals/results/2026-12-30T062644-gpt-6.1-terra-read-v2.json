@@ -1,0 +1,168 @@
+{
+ "runAt": "2026-12-30T06:26:44.476Z",
+ "reader": {
+  "kind": "model",
+  "model": "gpt-6.1-terra",
+  "promptVersion": "read-v2"
+ },
+ "rulesVersion": "rules-v2",
+ "seeds": 8,
+ "results": [
+  {
+   "variant": "photo",
+   "documents": 8,
+   "pages": 8,
+   "failedPages": 0,
+   "rows": 168,
+   "found": 168,
+   "extra": 0,
+   "cells": 1397,
+   "correct": 1380,
+   "located": 168,
+   "planted": 0,
+   "caught": 0,
+   "falseAlarms": 1,
+   "unclear": 5,
+   "ms": 399658,
+   "usd": 0.185115
+  }
+ ],
+ "misses": [
+  {
+   "variant": "photo",
+   "seed": 1,
+   "row": "p1r5",
+   "field": "balance",
+   "printed": "97,406.50",
+   "read": "97,406.00"
+  },
+  {
+   "variant": "photo",
+   "seed": 2,
+   "row": "p1r3",
+   "field": "date",
+   "printed": "09 Sep 2026",
+   "read": "10 Sep 2026"
+  },
+  {
+   "variant": "photo",
+   "seed": 2,
+   "row": "p1r19",
+   "field": "credit",
+   "printed": "2,140.00",
+   "read": "8,140.00"
+  },
+  {
+   "variant": "photo",
+   "seed": 3,
+   "row": "p1r10",
+   "field": "party",
+   "printed": "Tariq Jogezai",
+   "read": "Tariq Jogezaī"
+  },
+  {
+   "variant": "photo",
+   "seed": 4,
+   "row": "p1r2",
+   "field": "balance",
+   "printed": "68,975.00",
+   "read": "92,975.00"
+  },
+  {
+   "variant": "photo",
+   "seed": 4,
+   "row": "p1r3",
+   "field": "balance",
+   "printed": "73,365.00",
+   "read": "113,675.00"
+  },
+  {
+   "variant": "photo",
+   "seed": 4,
+   "row": "p1r5",
+   "field": "debit",
+   "printed": "2,470.00",
+   "read": "4,470.00"
+  },
+  {
+   "variant": "photo",
+   "seed": 4,
+   "row": "p1r14",
+   "field": "date",
+   "printed": "30 Oct 2026",
+   "read": "18 Oct 2026"
+  },
+  {
+   "variant": "photo",
+   "seed": 5,
+   "row": "p1r3",
+   "field": "balance",
+   "printed": "58,869.00",
+   "read": "68,869.00"
+  },
+  {
+   "variant": "photo",
+   "seed": 6,
+   "row": "p1r1",
+   "field": "balance",
+   "printed": "91,500.00",
+   "read": "81,500.00"
+  },
+  {
+   "variant": "photo",
+   "seed": 6,
+   "row": "p1r2",
+   "field": "txId",
+   "printed": "48240697609",
+   "read": "48240697960"
+  },
+  {
+   "variant": "photo",
+   "seed": 6,
+   "row": "p1r2",
+   "field": "party",
+   "printed": "Malik Makan",
+   "read": "Malik Saman"
+  },
+  {
+   "variant": "photo",
+   "seed": 6,
+   "row": "p1r3",
+   "field": "credit",
+   "printed": "4,240.00",
+   "read": "7,240.00"
+  },
+  {
+   "variant": "photo",
+   "seed": 6,
+   "row": "p1r17",
+   "field": "time",
+   "printed": "09:20",
+   "read": "13:20"
+  },
+  {
+   "variant": "photo",
+   "seed": 8,
+   "row": "p1r2",
+   "field": "party",
+   "printed": "Malik Makan",
+   "read": "Malik Kaman"
+  },
+  {
+   "variant": "photo",
+   "seed": 8,
+   "row": "p1r9",
+   "field": "party",
+   "printed": "Malik Makan",
+   "read": "Malik Kaman"
+  },
+  {
+   "variant": "photo",
+   "seed": 8,
+   "row": "p1r17",
+   "field": "party",
+   "printed": "Malik Makan",
+   "read": "Malik Kaman"
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "reader": {
+  "kind": "model",
+  "model": "gpt-6.1-terra",
+  "promptVersion": "read-v2",
+  "readAt": "2026-12-30T06:26:44.476Z"
+ },
+ "pages": [
+  {
+   "pageLabel": "Page 1 of 1",
+   "wallet": "Titli Wallet",
+   "holder": "Sana Gulrez",
+   "period": "01 Sep 2026 to 30 Nov 2026",
+   "opening": {
+    "text": "31,800.00",
+    "at": {
+     "x1": 94,
+     "y1": 210,
+     "x2": 304,
+     "y2": 213,
+     "h": 40
+    }
+   },
+   "closing": {
+    "text": "142,957.26",
+    "at": {
+     "x1": 314,
+     "y1": 214,
+     "x2": 523,
+     "y2": 217,
+     "h": 40
+    }
+   },
+   "rows": [
+    {
+     "date": "03 Sep 2026",
+     "time": "12:41",
+     "txId": "48611437542",
+     "type": "Money received",
+     "party": "Lakar Mandi Furniture",
+     "note": "Tankhwah Sep",
+     "debit": null,
+     "credit": "72,000.00",
+     "fee": null,
+     "balance": "103,800.00",
+     "at": {
+      "x1": 90,
+      "y1": 288,
+      "x2": 932,
+      "y2": 300,
+      "h": 27
+     }
+    },
+    {
+     "date": "05 Sep 2026",
+     "time": "13:18",
+     "txId": "48613787108",
+     "type": "Money sent",
+     "party": "Malik Makan",
+     "note": "Ghar ka kiraya",
+     "debit": "22,000.00",
+     "credit": null,
+     "fee": "25.00",
+     "balance": "81,775.00",
+     "at": {
+      "x1": 89,
+      "y1": 316,
+      "x2": 931,
+      "y2": 328,
+      "h": 27
+     }
+    },
+    {
+     "date": "06 Sep 2026",
+     "time": "09:43",
+     "txId": "48622104138",
+     "type": "Money sent",
+     "party": "Bushra Naz",
+     "note": "Shaadi ka tohfa",
+     "debit": "2,210.00",
+     "credit": null,
+     "fee": "37.00",
+     "balance": "79,528.00",
+     "at": {
+      "x1": 88,
+      "y1": 344,
+      "x2": 929,
+      "y2": 356,
+      "h": 27
+     }
+    },
+    {
+     "date": "10 Sep 2026",
+     "time": "08:30",
+     "txId": "48627907637",
+     "type": "Money received",
+     "party": "Imran Soomro",
+     "note": "Silai ke paise",
+     "debit": null,
+     "credit": "9,640.00",
+     "fee": null,
+     "balance": "89,168.00",
+     "at": {
+      "x1": 87,
+      "y1": 372,
+      "x2": 927,
+      "y2": 384,
+      "h": 27
+     }
+    },
+    {
+     "date": "12 Sep 2026",
+     "time": "15:16",
+     "txId": "48629517627",
+     "type": "Bill",
+     "party": "Roshni Electric",
+     "note": "Bijli ka bill",
+     "debit": "4,643.67",
+     "credit": null,
+     "fee": null,
+     "balance": "84,524.33",
+     "at": {
+      "x1": 86,
+      "y1": 400,
+      "x2": 925,
+      "y2": 412,
+      "h": 27
+     }
+    },
+    {
+     "date": "21 Sep 2026",
+     "time": "17:54",
+     "txId": "48636412208",
+     "type": "Money sent",
+     "party": "Mehwish Raza",
+     "note": "بچوں کی فیس",
+     "debit": "5,430.00",
+     "credit": null,
+     "fee": "25.00",
+     "balance": "79,069.33",
+     "at": {
+      "x1": 85,
+      "y1": 428,
+      "x2": 923,
+      "y2": 440,
+      "h": 27
+     }
+    },
+    {
+     "date": "26 Sep 2026",
+     "time": "11:59",
+     "txId": "48638169429",
+     "type": "Cash out",
+     "party": "Agent 4471",
+     "note": "Naqad raqam",
+     "debit": "10,690.00",
+     "credit": null,
+     "fee": "96.00",
+     "balance": "68,283.33",
+     "at": {
+      "x1": 84,
+      "y1": 456,
+      "x2": 921,
+      "y2": 468,
+      "h": 27
+     }
+    },
+    {
+     "date": "02 Oct 2026",
+     "time": "19:40",
+     "txId": "48639530020",
+     "type": "Money received",
+     "party": "Lakar Mandi Furniture",
+     "note": "Tankhwah Oct",
+     "debit": null,
+     "credit": "75,000.00",
+     "fee": null,
+     "balance": "143,283.33",
+     "at": {
+      "x1": 83,
+      "y1": 483,
+      "x2": 919,
+      "y2": 495,
+      "h": 27
+     }
+    },
+    {
+     "date": "04 Oct 2026",
+     "time": "13:22",
+     "txId": "48644756548",
+     "type": "Money sent",
+     "party": "Malik Makan",
+     "note": "کرایہ",
+     "debit": "22,000.00",
+     "credit": null,
+     "fee": "25.00",
+     "balance": "121,258.33",
+     "at": {
+      "x1": 82,
+      "y1": 511,
+      "x2": 917,
+      "y2": 523,
+      "h": 27
+     }
+    },
+    {
+     "date": "07 Oct 2026",
+     "time": "11:17",
+     "txId": "48652411672",
+     "type": "Money received",
+     "party": "Imran Soomro",
+     "note": "Silai ke paise",
+     "debit": null,
+     "credit": "13,920.00",
+     "fee": null,
+     "balance": "135,178.33",
+     "at": {
+      "x1": 81,
+      "y1": 538,
+      "x2": 915,
+      "y2": 550,
+      "h": 27
+     }
+    },
+    {
+     "date": "08 Oct 2026",
+     "time": "14:54",
+     "txId": "48653121256",
+     "type": "Cash out",
+     "party": "Agent 4471",
+     "note": "Naqad raqam",
+     "debit": "6,890.00",
+     "credit": null,
+     "fee": "131.00",
+     "balance": "128,157.33",
+     "at": {
+      "x1": 80,
+      "y1": 565,
+      "x2": 913,
+      "y2": 578,
+      "h": 27
+     }
+    },
+    {
+     "date": "16 Oct 2026",
+     "time": "11:38",
+     "txId": "48661876294",
+     "type": "Bill",
+     "party": "Roshni Electric",
+     "note": "Bijli ka bill",
+     "debit": "3,746.47",
+     "credit": null,
+     "fee": null,
+     "balance": "124,410.86",
+     "at": {
+      "x1": 79,
+      "y1": 592,
+      "x2": 911,
+      "y2": 605,
+      "h": 27
+     }
+    },
+    {
+     "date": "20 Oct 2026",
+     "time": "08:36",
+     "txId": "48666617910",
+     "type": "Merchant",
+     "party": "Peeli Gari Fuel",
+     "note": "Petrol",
+     "debit": "2,010.00",
+     "credit": null,
+     "fee": null,
+     "balance": "122,400.86",
+     "at": {
+      "x1": 78,
+      "y1": 619,
+      "x2": 909,
+      "y2": 632,
+      "h": 27
+     }
+    },
+    {
+     "date": "22 Oct 2026",
+     "time": "15:22",
+     "txId": "48669868946",
+     "type": "Mobile load",
+     "party": "Prepaid load",
+     "note": "Load",
+     "debit": "330.00",
+     "credit": null,
+     "fee": null,
+     "balance": "122,070.86",
+     "at": {
+      "x1": 77,
+      "y1": 647,
+      "x2": 907,
+      "y2": 659,
+      "h": 27
+     }
+    },
+    {
+     "date": "02 Nov 2026",
+     "time": "16:41",
+     "txId": "48671200723",
+     "type": "Money received",
+     "party": "Lakar Mandi Furniture",
+     "note": "Tankhwah Nov",
+     "debit": null,
+     "credit": "72,500.00",
+     "fee": null,
+     "balance": "194,570.86",
+     "at": {
+      "x1": 76,
+      "y1": 674,
+      "x2": 905,
+      "y2": 686,
+      "h": 27
+     }
+    },
+    {
+     "date": "04 Nov 2026",
+     "time": "08:38",
+     "txId": "48676342285",
+     "type": "Money sent",
+     "party": "Malik Makan",
+     "note": "Ghar ka kiraya",
+     "debit": "22,000.00",
+     "credit": null,
+     "fee": "25.00",
+     "balance": "172,545.86",
+     "at": {
+      "x1": 75,
+      "y1": 701,
+      "x2": 903,
+      "y2": 713,
+      "h": 27
+     }
+    },
+    {
+     "date": "15 Nov 2026",
+     "time": "17:54",
+     "txId": "48681707445",
+     "type": "Bill",
+     "party": "Roshni Electric",
+     "note": "Bijli ka bill",
+     "debit": "8,848.60",
+     "credit": null,
+     "fee": null,
+     "balance": "163,697.26",
+     "at": {
+      "x1": 74,
+      "y1": 728,
+      "x2": 901,
+      "y2": 740,
+      "h": 27
+     }
+    },
+    {
+     "date": "25 Nov 2026",
+     "time": "13:07",
+     "txId": "48688571966",
+     "type": "Money sent",
+     "party": "Bushra Naz",
+     "note": "Ammi ke liye",
+     "debit": "8,930.00",
+     "credit": null,
+     "fee": "29.00",
+     "balance": "154,738.26",
+     "at": {
+      "x1": 73,
+      "y1": 755,
+      "x2": 899,
+      "y2": 768,
+      "h": 27
+     }
+    },
+    {
+     "date": "26 Nov 2026",
+     "time": "12:46",
+     "txId": "48692671916",
+     "type": "Cash out",
+     "party": "Agent 4471",
+     "note": "Naqad raqam",
+     "debit": "4,490.00",
+     "credit": null,
+     "fee": "139.00",
+     "balance": "150,109.26",
+     "at": {
+      "x1": 72,
+      "y1": 782,
+      "x2": 897,
+      "y2": 795,
+      "h": 27
+     }
+    },
+    {
+     "date": "28 Nov 2026",
+     "time": "19:04",
+     "txId": "48701299773",
+     "type": "Cash out",
+     "party": "Agent 4471",
+     "note": "Naqad raqam",
+     "debit": "4,550.00",
+     "credit": null,
+     "fee": "122.00",
+     "balance": "145,437.26",
+     "at": {
+      "x1": 71,
+      "y1": 809,
+      "x2": 895,
+      "y2": 822,
+      "h": 27
+     }
+    },
+    {
+     "date": "30 Nov 2026",
+     "time": "10:46",
+     "txId": "48706491605",
+     "type": "Merchant",
+     "party": "Peeli Gari Fuel",
+     "note": "Petrol",
+     "debit": "2,480.00",
+     "credit": null,
+     "fee": null,
+     "balance": "142,957.26",
+     "at": {
+      "x1": 70,
+      "y1": 837,
+      "x2": 893,
+      "y2": 849,
+      "h": 27
+     }
+    }
+   ]
+  }
+ ],
+ "reread": []
+}

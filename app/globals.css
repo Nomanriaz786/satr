@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/* Tokens. Reasons are in docs/design.md. */
+:root {
+  --ground: #e9e8ee;
+  --sheet: #f8f7fa;
+  --field: #eceaf0;
+  --ink: #2b1d33;
+  --soft: #64596c;
+  --mark: #ffc73b;
+  --on-mark: #2b1d33;
+  --bad: #a32a1c;
+  --bad-tint: #f5e3e0;
+  --good: #17614f;
+  --warn: #6b4a00;
+  --warn-tint: #f3ead2;
+  --good-tint: #dcebe5;
+  --zoom-base: 100%;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --ground: #1d1824; --sheet: #29222f; --field: #352c3c; --ink: #efeaf2; --soft: #b4a9bb;
+  --bad: #ff9a8a; --bad-tint: #46272a; --good: #76cdb4; --good-tint: #22403c; --warn: #f0c667; --warn-tint: #40372a;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #1d1824; --sheet: #29222f; --field: #352c3c; --ink: #efeaf2; --soft: #b4a9bb;
+    --bad: #ff9a8a; --bad-tint: #46272a; --good: #76cdb4; --good-tint: #22403c; --warn: #f0c667; --warn-tint: #40372a;
+    color-scheme: dark;
+  }
+}
+/* On a phone the page starts at twice the width, so the rows can be read. */
+@media (max-width: 1023px) { :root { --zoom-base: 210%; } }
+
+@theme inline {
+  --color-ground: var(--ground);
+  --color-sheet: var(--sheet);
+  --color-field: var(--field);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-mark: var(--mark);
+  --color-on-mark: var(--on-mark);
+  --color-bad: var(--bad);
+  --color-bad-tint: var(--bad-tint);
+  --color-good: var(--good);
+  --color-good-tint: var(--good-tint);
+  --color-warn: var(--warn);
+  --color-warn-tint: var(--warn-tint);
+  --font-sans: var(--font-hanken), sans-serif;
+}
+
+body { background: var(--ground); color: var(--ink); font-family: var(--font-sans); font-variant-numeric: tabular-nums; }
+::selection { background: var(--mark); color: var(--on-mark); }
+* { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--soft) 55%, transparent) transparent; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+
+/* The highlighter: the same mark on the figure and on the statement. */
+.fig { padding: 2px 5px; margin: -2px -5px; border-radius: 3px; text-align: right; text-decoration: underline dotted; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent); text-underline-offset: 5px; }
+.link { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); text-underline-offset: 4px; }
+.link:hover { text-decoration-color: currentColor; }
+.fig-inline { padding: 1px 3px; margin: 0; }
+.fig:hover { background: color-mix(in srgb, var(--mark) 38%, transparent); }
+.fig[aria-pressed="true"] { background: var(--mark); color: var(--on-mark); text-decoration-color: transparent; }
+.band { fill: var(--mark); mix-blend-mode: multiply; animation: swipe 260ms ease-out both; }
+.band-rest { opacity: 0.5; }
+@keyframes swipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+@media (prefers-reduced-motion: reduce) { .band { animation: none; } }
